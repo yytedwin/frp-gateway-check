@@ -17,7 +17,7 @@ visitor → domain (DNS) → cloud server (public entry) → frp tunnel → loca
 
 Checking these by hand means `nslookup`, `curl`, and `netstat` in some order, every time. This tool just does that sequence and prints a plain-language report that names the likely failure layer.
 
-One honest caveat about this setup: **public speed is capped by the cloud server's bandwidth**, not by my local connection. A bargain cloud plan with a few Mbps of bandwidth is fine as an entry point, but video or large files served through it will never be faster than that cap — the checker reports reachability and latency, it cannot widen the pipe.
+One caveat about this setup: **public speed is capped by the cloud server's bandwidth**, not by my local connection. A bargain cloud plan with a few Mbps of bandwidth is fine as an entry point, but video or large files served through it are still limited by that cap — the checker reports reachability and latency, it cannot widen the pipe.
 
 ## What it does
 
